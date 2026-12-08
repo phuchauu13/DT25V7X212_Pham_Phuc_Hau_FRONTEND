@@ -151,6 +151,17 @@ export default {
           <i class="fas fa-address-card"></i>
         </h4>
         <ContactCard :contact="activeContact" />
+
+        <router-link
+          :to="{
+            name: 'contact.edit',
+            params: { id: activeContact._id },
+          }"
+          class="btn btn-sm btn-warning mt-2"
+        >
+          <i class="fas fa-edit"></i>
+          Hiệu chỉnh
+        </router-link>
       </div>
     </div>
   </div>
